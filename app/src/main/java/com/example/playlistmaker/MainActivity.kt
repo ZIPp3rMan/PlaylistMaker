@@ -3,7 +3,7 @@ package com.example.playlistmaker
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
-import android.widget.Toast
+import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
 
 class MainActivity : AppCompatActivity() {
@@ -17,16 +17,16 @@ class MainActivity : AppCompatActivity() {
 
         searchButton.setOnClickListener(object : View.OnClickListener {
             override fun onClick(v: View) {
-                Toast.makeText(this@MainActivity, R.string.search, Toast.LENGTH_SHORT).show()
+                startActivity(Intent(this@MainActivity, SearchActivity::class.java))
             }
         })
 
         libraryButton.setOnClickListener {
-            Toast.makeText(this, R.string.library, Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, LibraryActivity::class.java))
         }
 
         settingsButton.setOnClickListener {
-            Toast.makeText(this, R.string.settings, Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, SettingsActivity::class.java))
         }
     }
 }
