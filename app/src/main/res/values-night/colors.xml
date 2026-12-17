@@ -1,0 +1,6 @@
+<resources>
+    <color name="main_background">#1A1B22</color>
+    <color name="settings_background">#1A1B22</color>
+    <color name="settings_text">#FFFFFF</color>
+    <color name="settings_icon">#FFFFFF</color>
+</resources>
