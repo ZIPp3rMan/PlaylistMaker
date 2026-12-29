@@ -3,7 +3,7 @@
     <dimen name="icon_size">24dp</dimen>
     <dimen name="icon_padding">8dp</dimen>
     <dimen name="title_size">22sp</dimen>
-    <dimen name="row_size">61dp</dimen>
+    <dimen name="row_size">60dp</dimen>
     <dimen name="row_text">16sp</dimen>
     <dimen name="header_height">56dp</dimen>
     <dimen name="icon_margin">12dp</dimen>
