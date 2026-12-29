@@ -9,4 +9,11 @@
     <string name="share">Поделиться приложением</string>
     <string name="support">Написать в поддержку</string>
     <string name="agreement">Пользовательское соглашение</string>
+    <string name="clear_search">Очистить поисковый запрос</string>
+    <string name="course_url">https://practicum.yandex.ru/android-developer/</string>
+    <string name="agreement_url">https://yandex.ru/legal/practicum_offer/</string>
+    <string name="support_email">doublepudge@yandex.ru</string>
+    <string name="support_subject">Сообщение разработчикам и разработчицам приложения Playlist Maker</string>
+    <string name="support_message">Спасибо разработчикам и разработчицам за крутое приложение!</string>
+    <string name="no_app">Не найдено подходящее приложение</string>
 </resources>
